@@ -1,5 +1,4 @@
 /.DS_Store
-/.vscode
 /blog-details.html
 /blog.html
 /index2.html
@@ -17,3 +16,5 @@
 /works2.html
 /works3.html
 /works4.html
+config.bat
+node_modules
